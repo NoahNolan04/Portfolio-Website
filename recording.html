@@ -19,12 +19,12 @@
   <div class="wrap">
     <a href="index.html" class="brand" data-transition="back">Noah</a>
     <ul>
-      <li><a href="recording.html" class="active" style="--c:var(--c-rec)">Recording</a></li>
-      <li><a href="games.html" data-transition="forward">Games</a></li>
-      <li><a href="editing.html" data-transition="forward">Editing</a></li>
-      <li><a href="writing.html" data-transition="forward">Writing</a></li>
-      <li><a href="ux.html" data-transition="forward">UI/UX</a></li>
-      <li><a href="contact.html" data-transition="forward">Contact</a></li>
+      <li class="has-dd"><a href="recording.html" class="active" style="--c:var(--c-rec)">Recording</a><ul class="dropdown"><li><a href="recording.html#enigma-tapes" data-transition="forward">The Enigma Tapes</a></li><li><a href="recording.html#soundscape-project" data-transition="forward">Soundscape Project</a></li></ul></li>
+      <li class="has-dd"><a href="games.html" data-transition="forward">Games</a><ul class="dropdown"><li><a href="games.html#gravity-tower" data-transition="forward">Gravity Tower</a></li><li><a href="games.html#galactic-protector" data-transition="forward">Galactic Protector</a></li><li><a href="games.html#space-training" data-transition="forward">Space Training</a></li></ul></li>
+      <li class="has-dd"><a href="editing.html" data-transition="forward">Editing</a><ul class="dropdown"><li><a href="editing.html#ds344" data-transition="forward">DS344 Final Group Assignment</a></li><li><a href="editing.html#daebak-apology" data-transition="forward">Daebak Box Apology Video</a></li></ul></li>
+      <li class="has-dd"><a href="writing.html" data-transition="forward">Writing</a><ul class="dropdown"><li><a href="writing.html#seoul-clothing" data-transition="forward">Plus Size Clothing in Seoul</a></li><li><a href="writing.html#sonic-blend" data-transition="forward">The Sonic Blend Monologue</a></li><li><a href="writing.html#msi-part-1" data-transition="forward">Road to MSI: Part 1</a></li><li><a href="writing.html#msi-part-2" data-transition="forward">Road to MSI: Part 2</a></li><li><a href="writing.html#lcs-worlds" data-transition="forward">LCS at Worlds</a></li></ul></li>
+      <li class="has-dd"><a href="ux.html" data-transition="forward">UI/UX</a><ul class="dropdown"><li><a href="ux.html#valentines-day" data-transition="forward">Valentines Day Project</a></li></ul></li>
+      <li class="has-dd"><a href="contact.html" data-transition="forward">Contact</a><ul class="dropdown"><li><a href="contact.html#contact" data-transition="forward">Get in touch</a></li><li><a href="contact.html#about" data-transition="forward">About me</a></li><li><a href="noah-nolan-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li></ul></li>
     </ul>
   </div>
 </nav>
@@ -41,27 +41,27 @@
     <p class="intro">Voice work, podcasts, and sound design — the full collection. Press play.</p>
 
     <div class="grid two">
-      <article class="card reveal">
+      <article class="card reveal" id="enigma-tapes">
         <div class="body">
           <h3>The Enigma Tapes - Beacon of Youth</h3>
           <p class="meta">AUDIO STORY · 2026</p>
           <p>Produced, recorded, voice acted, and wrote dialogue for this project</p>
           <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/4Nuqy9Sj71eMla3OpDoeM7?utm_source=generator&t=0&si=b041e6250330467c" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
           <p style="margin-top:8px">
-            <a href="https://open.spotify.com/embed/episode/4Nuqy9Sj71eMla3OpDoeM7?utm_source=generator&t=0&si=75eefb114ac245c47" target="_blank" style="font-family:var(--font-mono);font-size:12px;color:var(--c)">
+            <a href="https://open.spotify.com/episode/4Nuqy9Sj71eMla3OpDoeM7" target="_blank" style="font-family:var(--font-mono);font-size:12px;color:var(--c)">
               Open in Spotify →
             </a>
           </p>
         </div>
       </article>
 
-      <article class="card reveal">
-        <img class="thumb" src="Soundscape image.png">
+      <article class="card reveal" id="soundscape-project">
+        <img class="thumb" src="soundscape-image.png">
         <div class="body">
           <h3>Soundscape Project</h3>
           <p class="meta">SOUNDSCAPE · 2026</p>
-          <p>Soundscape I created for a class assignment. Theme was star</p>
-          <audio controls src="SoundScape Project.mp3">Your browser doesn't support audio.</audio>
+          <p>Soundscape I created for a class assignment.</p>
+          <audio controls src="soundscape-project.mp3">Your browser doesn't support audio.</audio>
         </div>
       </article>
 
@@ -86,7 +86,7 @@
       </a>
 
       <!-- Update the filename below to match your resume PDF in the repo -->
-      <a class="icon-btn" href="Noah Nolan Resume 7_14_2026 copy.pdf" target="_blank" aria-label="View resume PDF">
+      <a class="icon-btn" href="noah-nolan-resume.pdf" target="_blank" aria-label="View resume PDF">
         <span class="circle">
           <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><line x1="9" y1="12" x2="16" y2="12"/><line x1="9" y1="16" x2="14" y2="16"/></svg>
         </span>
