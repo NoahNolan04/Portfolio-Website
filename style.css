@@ -264,3 +264,24 @@ body.pt-exit-back{
 }
 .icon-btn:hover .circle{background:var(--ink);color:var(--paper);transform:translateY(-3px)}
 .icon-btn:hover .label{color:var(--ink)}
+/* ===== 11. NAV DROPDOWNS (pill style) ===== */
+.nav li.has-dd{position:relative}
+.nav li.has-dd>a::after{content:"▾";margin-left:5px;font-size:9px;opacity:.5}
+.nav li.has-dd::before{content:"";position:absolute;left:0;right:0;top:100%;height:14px}
+.nav .dropdown{
+  position:absolute;top:calc(100% + 10px);left:50%;
+  transform:translate(-50%,6px);
+  display:flex;flex-direction:column;align-items:stretch;gap:6px;
+  padding:8px;background:var(--card);border:1px solid var(--line);
+  border-radius:28px;box-shadow:0 12px 32px rgba(0,0,0,.14);
+  opacity:0;visibility:hidden;
+  transition:opacity .18s,transform .18s,visibility .18s;z-index:60;
+}
+.nav li.has-dd:hover>.dropdown,.nav li.has-dd:focus-within>.dropdown{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.nav .dropdown a{
+  display:block;width:230px;padding:9px 18px;border-radius:999px;
+  text-align:center;white-space:nowrap;text-transform:none;font-size:12.5px;letter-spacing:0;
+  border:1px solid transparent;transition:background .15s,color .15s;
+}
+.nav .dropdown a:hover{background:var(--ink);color:var(--paper)}
+.card,section[id]{scroll-margin-top:90px}
