@@ -19,12 +19,12 @@
   <div class="wrap">
     <a href="index.html" class="brand" data-transition="back">Noah</a>
     <ul>
-      <li><a href="recording.html" data-transition="forward">Recording</a></li>
-      <li><a href="games.html" class="active" style="--c:var(--c-game)">Games</a></li>
-      <li><a href="editing.html" data-transition="forward">Editing</a></li>
-      <li><a href="writing.html" data-transition="forward">Writing</a></li>
-      <li><a href="ux.html" data-transition="forward">UI/UX</a></li>
-      <li><a href="contact.html" data-transition="forward">Contact</a></li>
+      <li class="has-dd"><a href="recording.html" data-transition="forward">Recording</a><ul class="dropdown"><li><a href="recording.html#enigma-tapes" data-transition="forward">The Enigma Tapes</a></li><li><a href="recording.html#soundscape-project" data-transition="forward">Soundscape Project</a></li></ul></li>
+      <li class="has-dd"><a href="games.html" class="active" style="--c:var(--c-game)">Games</a><ul class="dropdown"><li><a href="games.html#gravity-tower" data-transition="forward">Gravity Tower</a></li><li><a href="games.html#galactic-protector" data-transition="forward">Galactic Protector</a></li><li><a href="games.html#space-training" data-transition="forward">Space Training</a></li></ul></li>
+      <li class="has-dd"><a href="editing.html" data-transition="forward">Editing</a><ul class="dropdown"><li><a href="editing.html#ds344" data-transition="forward">DS344 Final Group Assignment</a></li><li><a href="editing.html#daebak-apology" data-transition="forward">Daebak Box Apology Video</a></li></ul></li>
+      <li class="has-dd"><a href="writing.html" data-transition="forward">Writing</a><ul class="dropdown"><li><a href="writing.html#seoul-clothing" data-transition="forward">Plus Size Clothing in Seoul</a></li><li><a href="writing.html#sonic-blend" data-transition="forward">The Sonic Blend Monologue</a></li><li><a href="writing.html#msi-part-1" data-transition="forward">Road to MSI: Part 1</a></li><li><a href="writing.html#msi-part-2" data-transition="forward">Road to MSI: Part 2</a></li><li><a href="writing.html#lcs-worlds" data-transition="forward">LCS at Worlds</a></li></ul></li>
+      <li class="has-dd"><a href="ux.html" data-transition="forward">UI/UX</a><ul class="dropdown"><li><a href="ux.html#valentines-day" data-transition="forward">Valentines Day Project</a></li></ul></li>
+      <li class="has-dd"><a href="contact.html" data-transition="forward">Contact</a><ul class="dropdown"><li><a href="contact.html#contact" data-transition="forward">Get in touch</a></li><li><a href="contact.html#about" data-transition="forward">About me</a></li><li><a href="noah-nolan-resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li></ul></li>
     </ul>
   </div>
 </nav>
@@ -41,8 +41,8 @@
     <p class="intro">Built solo in Unity (C#) under Forgetful Studios — the full collection of builds, prototypes, and devlogs.</p>
 
     <div class="grid three">
-      <article class="card reveal">
-        <img class="thumb" src="Gravity tower icon.png">
+      <article class="card reveal" id="gravity-tower">
+        <img class="thumb" src="gravity-tower-icon.png">
         <div class="body">
           <h3>Gravity Tower</h3>
           <p class="meta">UNITY · C# · PLATFORMER · PARTNER PROJECT · 2026</p>
@@ -52,8 +52,8 @@
         </div>
       </article>
 
-      <article class="card reveal">
-        <img class="thumb" src="Galactic Protector icon.png" alt="Cover art for the game">
+      <article class="card reveal" id="galactic-protector">
+        <img class="thumb" src="galactic-protector-icon.png" alt="Cover art for the game">
         <div class="body">
           <h3>Galactic Protector</h3>
           <p class="meta">UNITY · C# · 2D · 2024</p>
@@ -63,8 +63,8 @@
         </div>
       </article>
       
-      <article class="card reveal">
-        <img class="thumb" src="Space training icon.png" alt="Cover art for the game">
+      <article class="card reveal" id="space-training">
+        <img class="thumb" src="space-training-icon.png" alt="Cover art for the game">
         <div class="body">
           <h3>Space Training</h3>
           <p class="meta">UNITY · C# · 2D · 2024</p>
@@ -97,7 +97,7 @@
       </a>
 
       <!-- Update the filename below to match your resume PDF in the repo -->
-      <a class="icon-btn" href="Noah Nolan Resume 7_14_2026 copy.pdf" target="_blank" aria-label="View resume PDF">
+      <a class="icon-btn" href="noah-nolan-resume.pdf" target="_blank" aria-label="View resume PDF">
         <span class="circle">
           <svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4"/><line x1="9" y1="12" x2="16" y2="12"/><line x1="9" y1="16" x2="14" y2="16"/></svg>
         </span>
